@@ -142,7 +142,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
   <div class="pub-card">
     <div class="pub-card__main">
       <div class="pub-card__title">RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation</div>
-      <div class="pub-card__authors">Yue He, Zuyi Long, Tianyu Lin, Yumeng Guo, <strong>Huangwei Chen<sup>&dagger;</sup></strong>, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
+      <div class="pub-card__authors">Yue He<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong> Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
     </div>
     <div class="pub-card__side">
       <div class="pub-card__tags">
