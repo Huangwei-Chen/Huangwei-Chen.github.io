@@ -125,6 +125,22 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
   <div class="pub-card">
     <div class="pub-card__main">
+      <div class="pub-card__title">RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation</div>
+      <div class="pub-card__authors">Yue He<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
+    </div>
+    <div class="pub-card__side">
+      <div class="pub-card__tags">
+        <span class="pub-tag">AAAI 2027</span>
+      </div>
+      <div class="pub-card__links">
+        <a href="">Paper</a>
+        <!-- <a class="pub-bibtex" href="{{ '/files/bibtex/medcollab.bib' | relative_url }}" download="medcollab.bib">BibTex</a> -->
+      </div>
+    </div>
+  </div>
+
+  <div class="pub-card">
+    <div class="pub-card__main">
       <div class="pub-card__title">PathLens: A Lightweight Multimodal Reasoner for In-Depth Pathology Insights</div>
       <div class="pub-card__authors">Zhu Zhu<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Zhenyu Yan<sup>*</sup>, Donghao Zhang, Yueyi Wu, Yuqi Zhan, Weihao Cheng, Manli Zhao, Weizhong Gu, Yifei Chen, Feiwei Qin<sup>&dagger;</sup>, Gang Yu<sup>&dagger;</sup></div>
     </div>
@@ -135,22 +151,6 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
       <div class="pub-card__links">
         <a href="https://doi.org/10.1016/j.knosys.2026.116261">Paper</a>
         <a class="pub-bibtex" href="{{ '/files/bibtex/pathlens.bib' | relative_url }}" download="pathlens.bib">BibTex</a>
-      </div>
-    </div>
-  </div>
-
-  <div class="pub-card">
-    <div class="pub-card__main">
-      <div class="pub-card__title">RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation</div>
-      <div class="pub-card__authors">Yue He<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong> Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
-    </div>
-    <div class="pub-card__side">
-      <div class="pub-card__tags">
-        <span class="pub-tag">AAAI 2027</span>
-      </div>
-      <div class="pub-card__links">
-        <a href="">Paper</a>
-        <!-- <a class="pub-bibtex" href="{{ '/files/bibtex/medcollab.bib' | relative_url }}" download="medcollab.bib">BibTex</a> -->
       </div>
     </div>
   </div>
