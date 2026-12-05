@@ -69,38 +69,98 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   var input = document.getElementById("pub-search-input");
-  var list = document.getElementById("pub-list");
+  var list = document.getElementById("pub-list") || document.querySelector(".pub-list");
   var emptyState = document.getElementById("pub-empty");
   var count = document.getElementById("pub-count");
+  var filterButtons = Array.prototype.slice.call(document.querySelectorAll(".pub-filter[data-filter]"));
 
-  if (!input || !list || !emptyState) return;
+  if (!list) return;
 
   var cards = Array.prototype.slice.call(list.querySelectorAll(".pub-card"));
+  if (!cards.length) return;
+
+  var activeFilter = "all";
 
   function normalize(text) {
     return text.toLowerCase().replace(/\s+/g, " ").trim();
   }
 
-  function filterPublications() {
-    var query = normalize(input.value);
-    var visibleCount = 0;
+  function updateFilterCounts() {
+    if (!filterButtons.length) return;
+    var counts = { all: cards.length };
 
     cards.forEach(function (card) {
-      var matches = !query || normalize(card.textContent).indexOf(query) !== -1;
-      card.hidden = !matches;
-
-      if (matches) {
-        visibleCount += 1;
+      var category = normalize(card.getAttribute("data-category") || "");
+      if (category) {
+        counts[category] = (counts[category] || 0) + 1;
       }
     });
 
-    emptyState.hidden = visibleCount !== 0;
+    filterButtons.forEach(function (button) {
+      var filter = normalize(button.getAttribute("data-filter") || "all");
+      var badge = button.querySelector(".pub-filter__count");
+      if (badge) {
+        badge.textContent = String(counts[filter] || 0);
+      }
+    });
+  }
+
+  function filterPublications() {
+    var query = input ? normalize(input.value) : "";
+    var visibleCards = [];
+
+    cards.forEach(function (card) {
+      var category = normalize(card.getAttribute("data-category") || "");
+      var matchesCategory = activeFilter === "all" || category === activeFilter;
+      var matchesQuery = !query || normalize(card.textContent).indexOf(query) !== -1;
+      var matches = matchesCategory && matchesQuery;
+
+      card.hidden = !matches;
+      card.classList.remove("pub-card--last");
+
+      if (matches) {
+        visibleCards.push(card);
+      }
+    });
+
+    if (visibleCards.length) {
+      visibleCards[visibleCards.length - 1].classList.add("pub-card--last");
+    }
+
+    if (emptyState) {
+      emptyState.hidden = visibleCards.length !== 0;
+    }
 
     if (count) {
-      count.textContent = visibleCount + (visibleCount === 1 ? " entry" : " entries");
+      count.textContent = visibleCards.length + (visibleCards.length === 1 ? " entry" : " entries");
     }
   }
 
-  input.addEventListener("input", filterPublications);
+  if (filterButtons.length) {
+    updateFilterCounts();
+
+    filterButtons.forEach(function (button) {
+      button.addEventListener("click", function () {
+        var nextFilter = normalize(button.getAttribute("data-filter") || "all");
+        if (nextFilter === activeFilter) return;
+
+        activeFilter = nextFilter;
+
+        filterButtons.forEach(function (btn) {
+          var isActive = normalize(btn.getAttribute("data-filter") || "all") === activeFilter;
+          btn.classList.toggle("is-active", isActive);
+          btn.setAttribute("aria-pressed", isActive ? "true" : "false");
+        });
+
+        filterPublications();
+        list.scrollTop = 0;
+      });
+    });
+  }
+
+  if (input) {
+    input.addEventListener("input", filterPublications);
+  }
+
   filterPublications();
 });

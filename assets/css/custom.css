@@ -196,7 +196,12 @@ a {
   border-bottom: 1px solid #edf1f4;
 }
 
-.pub-card:last-child {
+.pub-card[hidden] {
+  display: none;
+}
+
+.pub-card:last-child,
+.pub-card--last {
   border-bottom: 0;
   padding-bottom: 0;
 }

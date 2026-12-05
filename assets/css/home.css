@@ -60,7 +60,8 @@ body {
 }
 .pub-list { padding: 0 0.9rem; border: 1px solid var(--home-line); border-top: 2px solid var(--home-ink); background: #fafbfc; }
 .pub-card { padding: 0.9rem 0; border-bottom-color: var(--home-line); }
-.pub-card:last-child { padding-bottom: 0.9rem; }
+.pub-card:last-child,
+.pub-card--last { padding-bottom: 0.9rem; border-bottom: 0; }
 .pub-card__title { font-weight: 650; line-height: 1.45; }
 .pub-card__authors { color: var(--home-muted); }
 .pub-tag { line-height: 1.5; color: #46515c; }
@@ -147,6 +148,58 @@ html, body { background: #fcfcfb; }
 .report-badge__name--short { letter-spacing: 5.5px; padding-left: 5.5px; box-sizing: border-box; }
 #reports + ul li > a:last-child { color: var(--home-ink); text-decoration: none; }
 #reports + ul li > a:last-child:hover { color: var(--home-accent); }
+.pub-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.45rem 1rem;
+  margin-bottom: 0.6rem;
+}
+.pub-header .pub-note {
+  padding: 0;
+}
+.pub-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+.pub-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.62rem;
+  border: 1px solid #dfe2df;
+  border-radius: 2px;
+  background: #f5f5f2;
+  color: var(--home-muted);
+  font-family: inherit;
+  font-size: 0.76em;
+  font-weight: 600;
+  line-height: 1.4;
+  cursor: pointer;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+}
+.pub-filter:hover {
+  background: #ecece6;
+  border-color: #c8cdce;
+  color: var(--home-ink);
+}
+.pub-filter.is-active {
+  background: var(--home-ink);
+  border-color: var(--home-ink);
+  color: #fff;
+}
+.pub-filter__count {
+  font-family: Consolas, monospace;
+  font-size: 0.88em;
+  font-weight: 500;
+  opacity: 0.75;
+}
+.pub-filter.is-active .pub-filter__count {
+  opacity: 0.82;
+}
 .pub-list { background: #fff; border: 1px solid #dfe2df; padding: 0 1rem; }
 .pub-card { padding: 1rem 0; transition: background-color 150ms ease; }
 .pub-card:hover { background-color: #f8f8f5; }
@@ -217,6 +270,8 @@ html, body { background: #fcfcfb; }
   .page__content > p:first-of-type { padding: 0.8rem; }
   .page__content h2 { margin-top: 1.3rem; }
   .page__content > p:first-of-type { font-size: 1em; }
+  .pub-header { gap: 0.4rem; }
+  .pub-filter { padding: 0.24rem 0.54rem; }
   .pub-list { padding: 0 0.65rem; }
   .sidebar .author__name { margin-top: 0; }
 }
