@@ -40,6 +40,50 @@ redirect_from:
 
 I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang University](https://www.zju.edu.cn/), jointly supervised by [Jianfeng Zhang (张建锋)](https://baike.baidu.com/item/%E5%BC%A0%E5%BB%BA%E9%94%8B/16602152) and [Prof. Haishuai Wang (王海帅)](https://person.zju.edu.cn/haishuaiwang). I received my B.Eng. degree in Computer Science and Technology from [Hangzhou Dianzi University](https://www.hdu.edu.cn/) in 2026, where I was supervised by [Prof. Feiwei Qin (秦飞巍)](https://faculty.hdu.edu.cn/jsjxy/qfw/main.htm) from [HDU-3DV-Lab](https://github.com/hdu-3dv/hdu-3dv.github.io). My academic interests lie in **Medical AI**, **MLLMs** and **AI Agents**.
 
+## Education {#education}
+
+<div class="edu-list">
+  <div class="edu-item">
+    <a class="edu-item__logo" href="https://www.zju.edu.cn/" aria-label="Zhejiang University">
+      <img src="{{ '/images/edu-zju.svg' | relative_url }}" alt="Zhejiang University logo" />
+    </a>
+    <div class="edu-item__body">
+      <div class="edu-item__main">
+        <div class="edu-item__school"><a href="https://www.zju.edu.cn/">Zhejiang University</a></div>
+        <div class="edu-item__degree">Ph.D. Student in Computer Technology, College of Computer Science and Technology</div>
+        <div class="edu-item__meta">Advisors: <a href="https://baike.baidu.com/item/%E5%BC%A0%E5%BB%BA%E9%94%8B/16602152">Prof. Jianfeng Zhang</a>, <a href="https://person.zju.edu.cn/haishuaiwang">Prof. Haishuai Wang</a>, and <a href="https://person.zju.edu.cn/bjj">Prof. Jiajun Bu</a></div>
+      </div>
+      <div class="edu-item__time">2026.09 – Present</div>
+    </div>
+  </div>
+  <div class="edu-item">
+    <a class="edu-item__logo" href="https://www.hdu.edu.cn/" aria-label="Hangzhou Dianzi University">
+      <img src="{{ '/images/edu-hdu.svg' | relative_url }}" alt="Hangzhou Dianzi University logo" />
+    </a>
+    <div class="edu-item__body">
+      <div class="edu-item__main">
+        <div class="edu-item__school"><a href="https://www.hdu.edu.cn/">Hangzhou Dianzi University</a></div>
+        <div class="edu-item__degree">B.Eng. in Computer Science and Technology, School of Computer Science</div>
+        <div class="edu-item__meta">Advisor: <a href="https://faculty.hdu.edu.cn/jsjxy/qfw/main.htm">Prof. Feiwei Qin</a> · Rank: 1/546</div>
+      </div>
+      <div class="edu-item__time">2022.09 – 2026.07</div>
+    </div>
+  </div>
+  <div class="edu-item">
+    <a class="edu-item__logo" href="https://www.cam.ac.uk/" aria-label="University of Cambridge">
+      <img src="{{ '/images/edu-cambridge.svg' | relative_url }}" alt="University of Cambridge logo" />
+    </a>
+    <div class="edu-item__body">
+      <div class="edu-item__main">
+        <div class="edu-item__school"><a href="https://www.cam.ac.uk/">University of Cambridge</a></div>
+        <div class="edu-item__degree">Summer Academic Exchange Program in Deep Learning</div>
+        <div class="edu-item__meta">Advisor: <a href="https://www.cl.cam.ac.uk/~pl219/">Prof. Pietro Liò</a></div>
+      </div>
+      <div class="edu-item__time">2024.07 – 2024.09</div>
+    </div>
+  </div>
+</div>
+
 ## News {#news}
 <div class="news-feed">
 	<ul>
@@ -65,10 +109,59 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 <!-- <div style="margin-top: 5px; font-size: small; margin-bottom: 0px;">⬆ Scrollable</div> -->
 ## Reports {#reports}
 
-- <a class="report-badge" href="https://mp.weixin.qq.com/s/OpfBNn7wcFB7_UpAkmzEGA"><span class="report-badge__label">报道</span><span class="report-badge__name">浙里思政</span></a> [以算法为笔，绘就有温度的青春答卷](https://mp.weixin.qq.com/s/OpfBNn7wcFB7_UpAkmzEGA)
-- <a class="report-badge" href="https://paper.people.com.cn/rmrb/pc/layout/202605/04/node_06.html"><span class="report-badge__label">报道</span><span class="report-badge__name">人民日报</span></a> [2024—2025学年度本专科生国家奖学金获奖学生代表名录](https://paper.people.com.cn/rmrb/pc/layout/202605/04/node_06.html)
-- <a class="report-badge" href="https://m.thepaper.cn/newsDetail_forward_30536383"><span class="report-badge__label">报道</span><span class="report-badge__name">澎湃新闻</span></a> [在杭电，看见奋斗足迹 ｜ 陈黄未：奔跑在“用AI解决领域痛点”的道路上](https://m.thepaper.cn/newsDetail_forward_30536383)
-- <a class="report-badge" href="https://zj.cnr.cn/gedilianbo/ls/20240806/t20240806_526836807.shtml"><span class="report-badge__label">报道</span><span class="report-badge__name report-badge__name--short">央广网</span></a> [中外学子对话黄帝文化，探寻乡村蝶变密码](https://zj.cnr.cn/gedilianbo/ls/20240806/t20240806_526836807.shtml)
+<div class="report-grid">
+  <a class="report-card" href="https://mp.weixin.qq.com/s/OpfBNn7wcFB7_UpAkmzEGA">
+    <div class="report-card__thumb">
+      <img src="{{ '/images/report-zhelisizheng.jpg' | relative_url }}" alt="浙里思政报道：以算法为笔，绘就有温度的青春答卷" style="object-position: 10% center;" loading="lazy" />
+    </div>
+    <div class="report-card__body">
+      <div class="report-card__meta">
+        <span class="report-card__outlet">浙里思政</span>
+        <span class="report-card__arrow" aria-hidden="true">↗</span>
+      </div>
+      <div class="report-card__title">以算法为笔，绘就有温度的青春答卷</div>
+    </div>
+  </a>
+
+  <a class="report-card" href="https://paper.people.com.cn/rmrb/pc/layout/202605/04/node_06.html">
+    <div class="report-card__thumb">
+      <img src="{{ '/images/report-rmrb.jpg' | relative_url }}" alt="人民日报：2024—2025学年度本专科生国家奖学金获奖学生代表名录" loading="lazy" />
+    </div>
+    <div class="report-card__body">
+      <div class="report-card__meta">
+        <span class="report-card__outlet">人民日报</span>
+        <span class="report-card__arrow" aria-hidden="true">↗</span>
+      </div>
+      <div class="report-card__title">2024—2025学年度本专科生国家奖学金获奖学生代表名录</div>
+    </div>
+  </a>
+
+  <a class="report-card" href="https://m.thepaper.cn/newsDetail_forward_30536383">
+    <div class="report-card__thumb">
+      <img src="{{ '/images/report-thepaper.jpg' | relative_url }}" alt="澎湃新闻：在杭电，看见奋斗足迹 ｜ 陈黄未：奔跑在“用AI解决领域痛点”的道路上" loading="lazy" />
+    </div>
+    <div class="report-card__body">
+      <div class="report-card__meta">
+        <span class="report-card__outlet">澎湃新闻</span>
+        <span class="report-card__arrow" aria-hidden="true">↗</span>
+      </div>
+      <div class="report-card__title">在杭电，看见奋斗足迹 ｜ 陈黄未：奔跑在“用AI解决领域痛点”的道路上</div>
+    </div>
+  </a>
+
+  <a class="report-card" href="https://zj.cnr.cn/gedilianbo/ls/20240806/t20240806_526836807.shtml">
+    <div class="report-card__thumb">
+      <img src="{{ '/images/report-cnr.jpg' | relative_url }}" alt="央广网：中外学子对话黄帝文化，探寻乡村蝶变密码" style="object-position: center 62%;" loading="lazy" />
+    </div>
+    <div class="report-card__body">
+      <div class="report-card__meta">
+        <span class="report-card__outlet">央广网</span>
+        <span class="report-card__arrow" aria-hidden="true">↗</span>
+      </div>
+      <div class="report-card__title">中外学子对话黄帝文化，探寻乡村蝶变密码</div>
+    </div>
+  </a>
+</div>
 
 ## Publications {#publications}
 

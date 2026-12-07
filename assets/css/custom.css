@@ -89,7 +89,38 @@ a {
 
 .masthead__menu-item {
   font-weight: 400;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.02em;
+}
+
+.masthead__menu-item--lg {
+  padding-right: 0.85rem;
+}
+
+.greedy-nav a {
+  margin: 0 0.55rem;
+}
+
+@media (min-width: 840px) {
+  .greedy-nav button.hidden + .visible-links {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 0.75rem;
+  }
+
+  .greedy-nav button.hidden + .visible-links li {
+    display: block;
+    flex-shrink: 0;
+  }
+
+  .greedy-nav button.hidden + .visible-links a {
+    margin: 0;
+  }
+
+  .greedy-nav button.hidden + .visible-links .masthead__menu-item--lg {
+    padding-right: 0;
+  }
 }
 
 .btn {
@@ -100,8 +131,8 @@ a {
 .nav-font-custom {
   font-family: "Trebuchet MS", "Source Sans Pro", -apple-system, ".SFNSText-Regular", "San Francisco", "Roboto", "Segoe UI", "Helvetica Neue", "Lucida Grande", Arial, sans-serif;
   font-weight: 300;
-  font-size: 0.85em;
-  letter-spacing: 0.5px;
+  font-size: 0.82em;
+  letter-spacing: 0.01em;
 }
 
 .pub-panel {
