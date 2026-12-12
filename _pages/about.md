@@ -58,7 +58,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 <div class="news-feed">
 	<ul>
     <li><time datetime="2026-12">2026.12</time> Our paper has been accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>!</li>
-    <li><time datetime="2026-09">2026.09</time> Our paper for <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a> has been selected as a candidate for the <strong>MICCAI Best Paper and Young Scientist Award</strong>!</li>
+    <li><time datetime="2026-09">2026.09</time> Our paper for <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a> has been selected as <strong>MICCAI Best Paper and Young Scientist Award Nominee</strong>!</li>
     <li><time datetime="2026-08">2026.08</time> Our paper for <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
     <li><time datetime="2026-08">2026.08</time> Our paper has been accepted by <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a>!</li>
     <li><time datetime="2026-07">2026.07</time> Our paper has been accepted by <a href="https://2026.acmmm.org/">ACMMM 2026</a>!</li>
@@ -80,19 +80,6 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 ## Reports {#reports}
 
 <div class="report-grid">
-  <a class="report-card" href="https://mp.weixin.qq.com/s/OpfBNn7wcFB7_UpAkmzEGA">
-    <div class="report-card__thumb">
-      <img src="{{ '/images/report-zhelisizheng.jpg' | relative_url }}" alt="浙里思政报道：以算法为笔，绘就有温度的青春答卷" style="object-position: 10% center;" loading="lazy" />
-    </div>
-    <div class="report-card__body">
-      <div class="report-card__meta">
-        <span class="report-card__outlet">浙里思政</span>
-        <span class="report-card__arrow" aria-hidden="true">↗</span>
-      </div>
-      <div class="report-card__title">以算法为笔，绘就有温度的青春答卷</div>
-    </div>
-  </a>
-
   <a class="report-card" href="https://paper.people.com.cn/rmrb/pc/layout/202605/04/node_06.html">
     <div class="report-card__thumb">
       <img src="{{ '/images/report-rmrb.jpg' | relative_url }}" alt="人民日报：2024—2025学年度本专科生国家奖学金获奖学生代表名录" loading="lazy" />
@@ -103,6 +90,19 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
         <span class="report-card__arrow" aria-hidden="true">↗</span>
       </div>
       <div class="report-card__title">2024—2025学年度本专科生国家奖学金获奖学生代表名录</div>
+    </div>
+  </a>
+
+  <a class="report-card" href="https://mp.weixin.qq.com/s/OpfBNn7wcFB7_UpAkmzEGA">
+    <div class="report-card__thumb">
+      <img src="{{ '/images/report-zhelisizheng.jpg' | relative_url }}" alt="浙里思政报道：以算法为笔，绘就有温度的青春答卷" style="object-position: 10% center;" loading="lazy" />
+    </div>
+    <div class="report-card__body">
+      <div class="report-card__meta">
+        <span class="report-card__outlet">浙里思政</span>
+        <span class="report-card__arrow" aria-hidden="true">↗</span>
+      </div>
+      <div class="report-card__title">以算法为笔，绘就有温度的青春答卷</div>
     </div>
   </a>
 
@@ -270,7 +270,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     <div class="pub-card__tags">
       <span class="pub-tag">MICCAI 2026</span>
       <span class="pub-tag pub-tag--highlight">Early Accept</span>
-      <span class="pub-tag pub-tag--highlight">MICCAI Best Paper and Young Scientist Award Candidate</span>
+      <span class="pub-tag pub-tag--highlight">MICCAI Best Paper and Young Scientist Award Nominee</span>
       <span class="pub-tag pub-tag--highlight">Shortlist (Top 0.5%)</span>
     </div>
     <h3 class="pub-card__title">GLeVE: Graph-Guided Lesion Grounding with Proposal Verification in 3D CT</h3>
