@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var dialog = document.createElement("dialog");
     dialog.className = "pub-citation";
     dialog.setAttribute("aria-labelledby", "pub-citation-heading");
-    dialog.innerHTML = '<div class="pub-citation__header"><h2 id="pub-citation-heading">BibTex</h2><button type="button" class="pub-citation__close" aria-label="Close citation">×</button></div><p class="pub-citation__title"></p><pre tabindex="0"></pre><div class="pub-citation__actions"><button type="button" class="pub-citation__copy">Copy</button><a download>Download .bib</a><span role="status"></span></div>';
+    dialog.innerHTML = '<div class="pub-citation__header"><h2 id="pub-citation-heading">BibTeX</h2><button type="button" class="pub-citation__close" aria-label="Close citation">×</button></div><p class="pub-citation__title"></p><pre tabindex="0"></pre><div class="pub-citation__actions"><button type="button" class="pub-citation__copy">Copy</button><a download>Download .bib</a><span role="status"></span></div>';
     document.body.appendChild(dialog);
 
     var citationTitle = dialog.querySelector(".pub-citation__title");
@@ -80,6 +80,9 @@ document.addEventListener("DOMContentLoaded", function () {
   if (!cards.length) return;
 
   var activeFilter = "all";
+  var toggle = document.querySelector(".pub-toggle");
+  var previewSize = 3;
+  var expanded = false;
 
   function normalize(text) {
     return text.toLowerCase().replace(/\s+/g, " ").trim();
@@ -123,6 +126,15 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
 
+    if (toggle) {
+      toggle.hidden = visibleCards.length <= previewSize;
+      toggle.setAttribute("aria-expanded", String(expanded));
+      toggle.textContent = expanded ? "Show fewer" : "Show all " + visibleCards.length + " publications";
+      if (!expanded) {
+        visibleCards.slice(previewSize).forEach(function (card) { card.hidden = true; });
+      }
+    }
+
     if (visibleCards.length) {
       visibleCards[visibleCards.length - 1].classList.add("pub-card--last");
     }
@@ -134,6 +146,22 @@ document.addEventListener("DOMContentLoaded", function () {
     if (count) {
       count.textContent = visibleCards.length + (visibleCards.length === 1 ? " entry" : " entries");
     }
+  }
+
+  if (toggle) {
+    toggle.addEventListener("click", function () {
+      expanded = !expanded;
+      filterPublications();
+      if (expanded) {
+        // Keep keyboard navigation at the first newly revealed paper.
+        var next = list.querySelectorAll(".pub-card:not([hidden])")[previewSize];
+        next.setAttribute("tabindex", "-1");
+        next.focus({ preventScroll: true });
+        next.scrollIntoView({ block: "nearest" });
+      } else {
+        toggle.scrollIntoView({ block: "nearest" });
+      }
+    });
   }
 
   if (filterButtons.length) {

@@ -2,4 +2,7 @@
 <script src="{{ '/assets/js/gallery.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/publications.js' | relative_url }}"></script>
 <script src="{{ '/assets/js/back-to-top.js' | relative_url }}"></script>
+{% if page.url == "/" %}
+<script src="{{ '/assets/js/home.js' | relative_url }}"></script>
+{% endif %}
 {% include analytics.html %}
