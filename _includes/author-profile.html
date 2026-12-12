@@ -24,8 +24,27 @@
       <h3 class="author__name">{{ author.name }}</h3>
     {% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
-    {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
-    {% if author.location %}<p class="author__location"><span aria-hidden="true">📍</span>{{ author.location }}</p>{% endif %}
+    {% if page.url == "/" %}
+      {% if author.bio %}<p class="author__bio">{{ author.bio | replace: ", ", "&ensp;·&ensp;" }}</p>{% endif %}
+      <div class="author__contact">
+        {% if author.email %}
+          <div class="author__email">
+            <a href="mailto:{{ author.email }}"><i class="fas fa-envelope" aria-hidden="true"></i>{{ author.email }}</a>
+            <button type="button" class="author__copy" aria-label="Copy email address" title="Copy email address" hidden>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="8" y="8" width="13" height="13" rx="2"/>
+                <path d="M16 5V4a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h1"/>
+              </svg>
+            </button>
+            <span role="status"></span>
+          </div>
+        {% endif %}
+        {% if author.location %}<span class="author__location"><span aria-hidden="true"></span>{{ author.location }}</span>{% endif %}
+      </div>
+    {% else %}
+      {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
+      {% if author.location %}<p class="author__location"><span aria-hidden="true">📍</span>{{ author.location }}</p>{% endif %}
+    {% endif %}
   </div>
 
   <div class="author__urls-wrapper">
@@ -37,7 +56,7 @@
       {% if author.uri %}
         <li><a href="{{ author.uri }}"><i class="fas fa-fw fa-link" aria-hidden="true"></i>{{ site.data.ui-text[site.locale].website_label | default: "Website" }}</a></li>
       {% endif %}
-      {% if author.email %}
+      {% if author.email and page.url != "/" %}
         <li><a href="mailto:{{ author.email }}"><i class="fas fa-fw fa-envelope" aria-hidden="true"></i> Email</a></li>
       {% endif %}
       {% if author.arxiv %}

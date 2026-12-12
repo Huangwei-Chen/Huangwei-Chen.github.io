@@ -164,6 +164,16 @@ document.addEventListener("DOMContentLoaded", function () {
     });
   }
 
+  function selectFilter(filter) {
+    activeFilter = filter;
+    filterButtons.forEach(function (button) {
+      var selected = normalize(button.getAttribute("data-filter") || "all") === filter;
+      button.classList.toggle("is-active", selected);
+      button.setAttribute("aria-pressed", String(selected));
+    });
+    filterPublications();
+  }
+
   if (filterButtons.length) {
     updateFilterCounts();
 
@@ -172,15 +182,7 @@ document.addEventListener("DOMContentLoaded", function () {
         var nextFilter = normalize(button.getAttribute("data-filter") || "all");
         if (nextFilter === activeFilter) return;
 
-        activeFilter = nextFilter;
-
-        filterButtons.forEach(function (btn) {
-          var isActive = normalize(btn.getAttribute("data-filter") || "all") === activeFilter;
-          btn.classList.toggle("is-active", isActive);
-          btn.setAttribute("aria-pressed", isActive ? "true" : "false");
-        });
-
-        filterPublications();
+        selectFilter(nextFilter);
         list.scrollTop = 0;
       });
     });
@@ -191,4 +193,42 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   filterPublications();
+
+  // A news link may point to a paper outside the current filter or preview.
+  function revealPaper(card) {
+    if (!card.hidden) return;
+    if (activeFilter !== "all" && activeFilter !== card.dataset.category) {
+      selectFilter("all");
+    }
+    if (card.hidden) {
+      expanded = true;
+      filterPublications();
+    }
+  }
+
+  document.querySelectorAll('.news-feed a[href^="#pub-"]').forEach(function (link) {
+    var card = document.getElementById(link.hash.slice(1));
+    if (!cards.includes(card)) return;
+    var title = card.querySelector(".pub-card__title").textContent;
+    link.title = title;
+    link.setAttribute("aria-label", "View " + link.textContent + ": " + title);
+    card.tabIndex = -1;
+    link.addEventListener("click", function (event) {
+      // Use native fragment navigation instead of the theme's smooth-scroll handler.
+      event.stopPropagation();
+      if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+        revealPaper(card);
+      }
+    }, true);
+  });
+
+  function followFragment() {
+    var card = document.getElementById(location.hash.slice(1));
+    if (cards.includes(card) && card.hidden) {
+      revealPaper(card);
+      card.scrollIntoView({ block: "start" });
+    }
+  }
+  window.addEventListener("hashchange", followFragment);
+  followFragment();
 });

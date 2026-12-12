@@ -3,11 +3,12 @@
    ========================================================================== */
 
 %tab-focus {
-  /* Default*/
-  outline: thin dotted $warning-color;
-  /* Webkit*/
-  outline: 5px auto $warning-color;
+  outline: 2px solid $link-color;
   outline-offset: -2px;
+
+  &:not(:focus-visible) {
+    outline: none;
+  }
 }
 
 /*

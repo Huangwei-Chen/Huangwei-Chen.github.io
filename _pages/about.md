@@ -55,27 +55,28 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 </div>
 
 ## News {#news}
-<div class="news-feed">
-	<ul>
-    <li><time datetime="2026-12">2026.12</time> Our paper has been accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>!</li>
-    <li><time datetime="2026-09">2026.09</time> Our paper for <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a> has been selected as <strong>MICCAI Best Paper and Young Scientist Award Nominee</strong>!</li>
-    <li><time datetime="2026-08">2026.08</time> Our paper for <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
-    <li><time datetime="2026-08">2026.08</time> Our paper has been accepted by <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a>!</li>
-    <li><time datetime="2026-07">2026.07</time> Our paper has been accepted by <a href="https://2026.acmmm.org/">ACMMM 2026</a>!</li>
-    <li><time datetime="2026-06">2026.06</time> Our paper has been accepted by <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a>!</li>
-    <li><time datetime="2026-06">2026.06</time> Our paper has been accepted by <a href="https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control">BSPC</a> (IF=5.7)!</li>
-    <li><time datetime="2026-05">2026.05</time> Our paper has been accepted by <a href="https://www.sciencedirect.com/journal/knowledge-based-systems">KBS</a> (IF=7.6)!</li>
-    <li><time datetime="2026-05">2026.05</time> Our paper has been early accepted by <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a>!</li>
+<div class="news-feed" id="news-feed">
+  <ul>
+    <li><time datetime="2026-12">2026.12</time> Our <a href="#pub-rxmas">paper</a> has been accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>!</li>
+    <li><time datetime="2026-09">2026.09</time> Our <a href="#pub-gleve">paper</a> for <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a> has been selected as <strong>MICCAI Best Paper and Young Scientist Award Nominee</strong>!</li>
+    <li><time datetime="2026-08">2026.08</time> Our <a href="#pub-medcollab">paper</a> for <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
+    <li><time datetime="2026-08">2026.08</time> Our <a href="#pub-medcollab">paper</a> has been accepted by <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a>!</li>
+    <li><time datetime="2026-07">2026.07</time> Our <a href="#pub-rare">paper</a> has been accepted by <a href="https://2026.acmmm.org/">ACMMM 2026</a>!</li>
+    <li><time datetime="2026-06">2026.06</time> Our <a href="#pub-ordinal-diffusion">paper</a> has been accepted by <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a>!</li>
+    <li><time datetime="2026-06">2026.06</time> Our <a href="#pub-mmlnb">paper</a> has been accepted by <a href="https://www.sciencedirect.com/journal/biomedical-signal-processing-and-control">BSPC</a> (IF=5.7)!</li>
+    <li><time datetime="2026-05">2026.05</time> Our <a href="#pub-pathlens">paper</a> has been accepted by <a href="https://www.sciencedirect.com/journal/knowledge-based-systems">KBS</a> (IF=7.6)!</li>
+    <li><time datetime="2026-05">2026.05</time> Our <a href="#pub-gleve">paper</a> has been early accepted by <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a>!</li>
     <li><time datetime="2026-05">2026.05</time> Featured in <a href="https://paper.people.com.cn/rmrb/pc/layout/202605/04/node_06.html"><strong>People's Daily</strong></a> as the <strong>only undergraduate representative from Zhejiang Province</strong> among the outstanding National Scholarship recipients nationwide!</li>
-    <li><time datetime="2026-04">2026.04</time> Our paper for <a href="https://2026.aclweb.org/">ACL 2026</a> has been selected as an <strong>Award Candidate</strong>!</li>
-    <li><time datetime="2026-04">2026.04</time> Our paper for <a href="https://2026.aclweb.org/">ACL 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
-    <li><time datetime="2026-04">2026.04</time> Our 2 papers have been accepted by <a href="https://2026.aclweb.org/">ACL 2026</a>!</li>
-		<li><time datetime="2026-03">2026.03</time> Our paper for <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
-		<li><time datetime="2026-01">2026.01</time> Our paper has been accepted by <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a>!</li>
-		<li><time datetime="2025-12">2025.12</time> Our abstract for <a href="https://eaucongress.uroweb.org">EAU 26</a> has been selected for <strong>Oral Presentation</strong>!</li>
-		<li><time datetime="2025-12">2025.12</time> Our abstract has been accepted by <a href="https://eaucongress.uroweb.org">EAU 26</a>!</li>
-	</ul>
+    <li><time datetime="2026-04">2026.04</time> Our <a href="#pub-scout">paper</a> for <a href="https://2026.aclweb.org/">ACL 2026</a> has been selected as an <strong>Award Candidate</strong>!</li>
+    <li><time datetime="2026-04">2026.04</time> Our <a href="#pub-scout">paper</a> for <a href="https://2026.aclweb.org/">ACL 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
+    <li><time datetime="2026-04">2026.04</time> Our <a href="#pub-scout">main conference paper</a> and <a href="#pub-beyond-individual">Findings paper</a> have been accepted by <a href="https://2026.aclweb.org/">ACL 2026</a>!</li>
+    <li><time datetime="2026-03">2026.03</time> Our <a href="#pub-geoproto">paper</a> for <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
+    <li><time datetime="2026-01">2026.01</time> Our <a href="#pub-geoproto">paper</a> has been accepted by <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a>!</li>
+    <li><time datetime="2025-12">2025.12</time> Our <a href="#pub-uromas">abstract</a> for <a href="https://eaucongress.uroweb.org">EAU 26</a> has been selected for <strong>Oral Presentation</strong>!</li>
+    <li><time datetime="2025-12">2025.12</time> Our <a href="#pub-uromas">abstract</a> has been accepted by <a href="https://eaucongress.uroweb.org">EAU 26</a>!</li>
+  </ul>
 </div>
+<button type="button" class="news-toggle list-toggle" aria-controls="news-feed" aria-expanded="false" hidden>Show all news</button>
 
 ## Reports {#reports}
 
@@ -146,7 +147,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 </div>
 
 <div class="pub-list" id="pub-list">
-  <article class="pub-card" data-category="conference">
+  <article id="pub-beyond-individual" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">Findings of ACL 2026</span>
     </div>
@@ -158,7 +159,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-ordinal-diffusion" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">MICCAI 2026</span>
     </div>
@@ -170,7 +171,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="journal">
+  <article id="pub-mmlnb" class="pub-card" data-category="journal">
     <div class="pub-card__tags">
       <span class="pub-tag">Biomedical Signal Processing and Control</span>
     </div>
@@ -182,7 +183,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-rxmas" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">AAAI 2027</span>
     </div>
@@ -190,7 +191,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     <div class="pub-card__authors">Yue He<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
   </article>
 
-  <article class="pub-card" data-category="journal">
+  <article id="pub-pathlens" class="pub-card" data-category="journal">
     <div class="pub-card__tags">
       <span class="pub-tag">Knowledge-Based Systems</span>
     </div>
@@ -202,7 +203,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-medcollab" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">NLPCC 2026</span>
       <span class="pub-tag pub-tag--highlight">Oral</span>
@@ -215,7 +216,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-scout" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">ACL 2026</span>
       <span class="pub-tag pub-tag--highlight">Oral</span>
@@ -229,7 +230,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-geoproto" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">ICASSP 2026</span>
       <span class="pub-tag pub-tag--highlight">Oral</span>
@@ -242,7 +243,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-uromas" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">EAU 2026</span>
       <span class="pub-tag pub-tag--highlight">Oral</span>
@@ -255,7 +256,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-rare" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">ACM MM 2026</span>
     </div>
@@ -266,7 +267,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
   </article>
 
-  <article class="pub-card" data-category="conference">
+  <article id="pub-gleve" class="pub-card" data-category="conference">
     <div class="pub-card__tags">
       <span class="pub-tag">MICCAI 2026</span>
       <span class="pub-tag pub-tag--highlight">Early Accept</span>
@@ -306,25 +307,32 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
   </article>
 </div>
 
-<button type="button" class="pub-toggle" aria-controls="pub-list" aria-expanded="false" hidden>Show all publications</button>
+<button type="button" class="pub-toggle list-toggle" aria-controls="pub-list" aria-expanded="false" hidden>Show all publications</button>
 
 ## Honors {#honors}
 
-### Awards
-
-- *2023.12* Provincial Government Scholarship
-- *2024.12* National Scholarship
-- *2025.10* **Finalist (Top 15) in Zhejiang Provincial National Scholarship Special Evaluation**
-- *2025.12* National Scholarship
-- *2026.06* Outstanding Graduate of Zhejiang Province
-
-### Competitions
-
-- *2024.05* **Meritorious Winner**, Interdisciplinary Contest in Modeling (ICM)
-- *2024.10* **Silver Medal**, China International College Students' Innovation Competition
-- *2025.07* **Two Gold Medals (one Provincial Top 10)**, Zhejiang International College Students' Innovation Competition
-- *2025.07* **Silver Medal**, Zhejiang College Students' "Challenge Cup" Extracurricular Academic Science and Technology Works Competition (AI+ Track)
-- *2025.10* **Silver Medal**, China International College Students' Innovation Competition
+<div class="honors-grid">
+  <section aria-labelledby="awards">
+    <h3 id="awards">Awards</h3>
+    <ul>
+      <li><time datetime="2023-12">2023.12</time><span>Provincial Government Scholarship</span></li>
+      <li><time datetime="2024-12">2024.12</time><strong class="honor-highlight">National Scholarship</strong></li>
+      <li><time datetime="2025-10">2025.10</time><span><strong>Finalist (Top 15)</strong> in Zhejiang Provincial National Scholarship Special Evaluation</span></li>
+      <li><time datetime="2025-12">2025.12</time><strong class="honor-highlight">National Scholarship</strong></li>
+      <li><time datetime="2026-06">2026.06</time><span>Outstanding Graduate of Zhejiang Province</span></li>
+    </ul>
+  </section>
+  <section aria-labelledby="competitions">
+    <h3 id="competitions">Competitions</h3>
+    <ul>
+      <li><time datetime="2024-05">2024.05</time><span><strong>Meritorious Winner</strong>, Interdisciplinary Contest in Modeling (ICM)</span></li>
+      <li><time datetime="2024-10">2024.10</time><span><strong>Silver Medal</strong>, China International College Students’ Innovation Competition</span></li>
+      <li><time datetime="2025-07">2025.07</time><span><strong class="honor-highlight">Two Gold Medals</strong> (one Provincial Top 10), Zhejiang International College Students’ Innovation Competition</span></li>
+      <li><time datetime="2025-07">2025.07</time><span><strong>Silver Medal</strong>, Zhejiang College Students’ “Challenge Cup” Extracurricular Academic Science and Technology Works Competition (AI+ Track)</span></li>
+      <li><time datetime="2025-10">2025.10</time><span><strong>Silver Medal</strong>, China International College Students’ Innovation Competition</span></li>
+    </ul>
+  </section>
+</div>
 
 ## Services {#services}
 
