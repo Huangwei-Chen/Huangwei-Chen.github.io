@@ -189,6 +189,10 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
     </div>
     <h3 class="pub-card__title">RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation</h3>
     <div class="pub-card__authors">Yue He<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Zuyi Long, Tianyu Lin, Yumeng Guo, Feiwei Qin<sup>&dagger;</sup>, Zhu Zhu<sup>&dagger;</sup></div>
+    <div class="pub-card__links">
+      <a href="https://arxiv.org/abs/2612.22478">Paper</a>
+      <a class="pub-bibtex" href="{{ '/files/bibtex/rxmas.bib' | relative_url }}" download="rxmas.bib">BibTeX</a>
+    </div>
   </article>
 
   <article id="pub-pathlens" class="pub-card" data-category="journal">
