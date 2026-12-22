@@ -57,6 +57,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 ## News {#news}
 <div class="news-feed" id="news-feed">
   <ul>
+    <li><time datetime="2026-12">2026.12</time> Our <a href="#pub-divergence">paper</a> has been accepted by <a href="https://www.nature.com/npjdigitalmed/">npj Digital Medicine</a>!</li>
     <li><time datetime="2026-12">2026.12</time> Our <a href="#pub-rxmas">paper</a> has been accepted by <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>!</li>
     <li><time datetime="2026-09">2026.09</time> Our <a href="#pub-gleve">paper</a> for <a href="https://conferences.miccai.org/2026/en/">MICCAI 2026</a> has been selected as <strong>MICCAI Best Paper and Young Scientist Award Nominee</strong>!</li>
     <li><time datetime="2026-08">2026.08</time> Our <a href="#pub-medcollab">paper</a> for <a href="http://tcci.ccf.org.cn/conference/2026/">NLPCC 2026</a> has been selected for <strong>Oral Presentation</strong>!</li>
@@ -138,9 +139,9 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
 <div class="pub-header">
   <div class="pub-filters" role="group" aria-label="Filter publications by type">
-    <button type="button" class="pub-filter is-active" data-filter="all" aria-pressed="true">All <span class="pub-filter__count">13</span></button>
+    <button type="button" class="pub-filter is-active" data-filter="all" aria-pressed="true">All <span class="pub-filter__count">14</span></button>
     <button type="button" class="pub-filter" data-filter="conference" aria-pressed="false">Conference <span class="pub-filter__count">9</span></button>
-    <button type="button" class="pub-filter" data-filter="journal" aria-pressed="false">Journal <span class="pub-filter__count">2</span></button>
+    <button type="button" class="pub-filter" data-filter="journal" aria-pressed="false">Journal <span class="pub-filter__count">3</span></button>
     <button type="button" class="pub-filter" data-filter="preprint" aria-pressed="false">Preprint <span class="pub-filter__count">2</span></button>
   </div>
   <div class="pub-note"><sup>*</sup> Equal contribution. <sup>&dagger;</sup> Corresponding author.</div>
@@ -181,6 +182,14 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
       <a href="https://arxiv.org/abs/2503.12927">Paper</a>
       <a class="pub-bibtex" href="{{ '/files/bibtex/mmlnb.bib' | relative_url }}" download="mmlnb.bib">BibTeX</a>
     </div>
+  </article>
+
+  <article id="pub-divergence" class="pub-card" data-category="journal">
+    <div class="pub-card__tags">
+      <span class="pub-tag">npj Digital Medicine</span>
+    </div>
+    <h3 class="pub-card__title">Divergence between rubric-defined documentation quality and human-facing text volume in simulated urological AI encounters</h3>
+    <div class="pub-card__authors">Yining Chen<sup>*</sup>, <strong>Huangwei Chen<sup>*</sup></strong>, Yalong Chen<sup>*</sup>, Huailan Wang, Naijin Xu, Minxiao Jiang, Hao Lu, Jieyang Lu, Haohua Lu, Dingnan Ma, Lifeng Ding, Junyao Xu, Mengxuan Li, Shicheng Yu, Lei Wu<sup>&dagger;</sup>, Jiajun Bu<sup>&dagger;</sup>, Gonghui Li<sup>&dagger;</sup></div>
   </article>
 
   <article id="pub-rxmas" class="pub-card" data-category="conference">
