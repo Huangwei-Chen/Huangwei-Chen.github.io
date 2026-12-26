@@ -84,7 +84,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 <div class="report-grid">
   <a class="report-card" href="https://paper.people.com.cn/rmrb/pc/layout/202605/04/node_06.html">
     <div class="report-card__thumb">
-      <img src="{{ '/images/report-rmrb.jpg' | relative_url }}" alt="人民日报：2024—2025学年度本专科生国家奖学金获奖学生代表名录" loading="lazy" />
+      <img src="{{ '/images/previews/report-rmrb.webp' | relative_url }}" width="480" height="270" alt="人民日报：2024—2025学年度本专科生国家奖学金获奖学生代表名录" loading="lazy" decoding="async" />
     </div>
     <div class="report-card__body">
       <div class="report-card__meta">
@@ -97,7 +97,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
   <a class="report-card" href="https://mp.weixin.qq.com/s/OpfBNn7wcFB7_UpAkmzEGA">
     <div class="report-card__thumb">
-      <img src="{{ '/images/report-zhelisizheng.jpg' | relative_url }}" alt="浙里思政报道：以算法为笔，绘就有温度的青春答卷" style="object-position: 10% center;" loading="lazy" />
+      <img src="{{ '/images/previews/report-zhelisizheng.webp' | relative_url }}" width="480" height="205" alt="浙里思政报道：以算法为笔，绘就有温度的青春答卷" style="object-position: 10% center;" loading="lazy" decoding="async" />
     </div>
     <div class="report-card__body">
       <div class="report-card__meta">
@@ -110,7 +110,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
   <a class="report-card" href="https://m.thepaper.cn/newsDetail_forward_30536383">
     <div class="report-card__thumb">
-      <img src="{{ '/images/report-thepaper.jpg' | relative_url }}" alt="澎湃新闻：在杭电，看见奋斗足迹 ｜ 陈黄未：奔跑在“用AI解决领域痛点”的道路上" loading="lazy" />
+      <img src="{{ '/images/previews/report-thepaper.webp' | relative_url }}" width="480" height="270" alt="澎湃新闻：在杭电，看见奋斗足迹 ｜ 陈黄未：奔跑在“用AI解决领域痛点”的道路上" loading="lazy" decoding="async" />
     </div>
     <div class="report-card__body">
       <div class="report-card__meta">
@@ -123,7 +123,7 @@ I am a Ph.D. student in [EAGLE-Lab](https://eagle.zju.edu.cn/) at [Zhejiang Univ
 
   <a class="report-card" href="https://zj.cnr.cn/gedilianbo/ls/20240806/t20240806_526836807.shtml">
     <div class="report-card__thumb">
-      <img src="{{ '/images/report-cnr.jpg' | relative_url }}" alt="央广网：中外学子对话黄帝文化，探寻乡村蝶变密码" style="object-position: center 62%;" loading="lazy" />
+      <img src="{{ '/images/previews/report-cnr.webp' | relative_url }}" width="480" height="320" alt="央广网：中外学子对话黄帝文化，探寻乡村蝶变密码" style="object-position: center 62%;" loading="lazy" decoding="async" />
     </div>
     <div class="report-card__body">
       <div class="report-card__meta">
@@ -361,23 +361,13 @@ Reviewer: NeurIPS 2026, EMNLP 2026, NLPCC 2026, ICLR 2027
 <div class="jg-scroll-fade">
   <div class="jg-scroll">
     <div class="jg" id="gallery-grid">
-      <img src="/images/2026毕业生代表.JPG" alt="2026毕业生代表" class="gallery-img" />
-      <!-- <img src="/images/2026黑独山.jpg" alt="2026黑独山" class="gallery-img" /> -->
-      <img src="/images/2026小柴旦湖.jpg" alt="2026小柴旦湖" class="gallery-img" />
-      <img src="/images/2026察尔汗盐湖.jpg" alt="2026察尔汗盐湖" class="gallery-img" />
-      <img src="/images/2025国特合照.JPG" alt="2025国特合照" class="gallery-img" />
-      <img src="/images/2025国特答辩.jpg" alt="2025国特答辩" class="gallery-img" />
-      <img src="/images/2025守正之星（竖屏）.jpg" alt="2025守正之星（竖屏）" class="gallery-img" />
-      <img src="/images/2025室友讨论.jpg" alt="2025室友讨论" class="gallery-img" />
-      <img src="/images/2025长白山.jpg" alt="2025长白山" class="gallery-img" />
-      <img src="/images/2025百大领奖.jpg" alt="2025百大领奖" class="gallery-img" />
-      <img src="/images/2026浙江教科.jpg" alt="2026浙江教科" class="gallery-img" />
-      <img src="/images/2023西湖.JPG" alt="2023西湖" class="gallery-img" />
-      <img src="/images/2023先进班集体答辩.jpeg" alt="2023先进班集体答辩" class="gallery-img" />
-      <img src="/images/2023亚运会-工作照.JPG" alt="2023亚运会-工作照" class="gallery-img" />
-      <img src="/images/2025松花江铁路大桥.jpg" alt="2025松花江铁路大桥" class="gallery-img" />
-      <img src="/images/2024计算机设计大赛.JPG" alt="2024计算机设计大赛" class="gallery-img" />
-      <img src="/images/2024剑桥火车站.JPG" alt="2024剑桥火车站" class="gallery-img" />
+      {% for photo in site.data.gallery %}
+        {% assign name = photo.file | split: '.' | first %}
+        {% assign preview = photo.preview | default: name | append: '.webp' %}
+        <a class="jg-item" href="{{ photo.file | prepend: '/images/' | relative_url }}">
+          <img class="gallery-img" src="{{ preview | prepend: '/images/previews/' | relative_url }}" alt="{{ name | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async" />
+        </a>
+      {% endfor %}
     </div>
   </div>
 </div>
@@ -385,5 +375,5 @@ Reviewer: NeurIPS 2026, EMNLP 2026, NLPCC 2026, ICLR 2027
 ## Visitors {#visitors}
 
 <div class="visitor-map" aria-label="Visitor map">
-  <script type="text/javascript" id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=qQIIxBccOiUnjAAbAmGJQK98gTFKuN0-FvFi2qn3ipQ&amp;cl=ffffff&amp;w=a"></script>
+  <script async id="mapmyvisitors" src="https://mapmyvisitors.com/map.js?d=qQIIxBccOiUnjAAbAmGJQK98gTFKuN0-FvFi2qn3ipQ&amp;cl=ffffff&amp;w=a"></script>
 </div>

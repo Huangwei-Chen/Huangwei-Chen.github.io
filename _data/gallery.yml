@@ -1,0 +1,18 @@
+# Original file and dimensions of its WebP preview in images/previews/.
+- { file: "2026毕业生代表.JPG", width: 960, height: 640 }
+# 2026黑独山.jpg
+- { file: "2026小柴旦湖.jpg", width: 853, height: 640 }
+- { file: "2026察尔汗盐湖.jpg", width: 852, height: 640 }
+- { file: "2025国特合照.JPG", width: 1219, height: 640 }
+- { file: "2025国特答辩.jpg", width: 960, height: 640 }
+- { file: "2025守正之星（竖屏）.jpg", width: 427, height: 640 }
+- { file: "2025室友讨论.jpg", width: 960, height: 640 }
+- { file: "2025长白山.jpg", width: 960, height: 640 }
+- { file: "2025百大领奖.jpg", width: 960, height: 640 }
+- { file: "2026浙江教科.jpg", width: 975, height: 640 }
+- { file: "2023西湖.JPG", width: 960, height: 640 }
+- { file: "2023先进班集体答辩.jpeg", preview: "profile-defense-2023", width: 480, height: 640 }
+- { file: "2023亚运会-工作照.JPG", width: 960, height: 640 }
+- { file: "2025松花江铁路大桥.jpg", width: 427, height: 640 }
+- { file: "2024计算机设计大赛.JPG", width: 960, height: 640 }
+- { file: "2024剑桥火车站.JPG", width: 960, height: 640 }

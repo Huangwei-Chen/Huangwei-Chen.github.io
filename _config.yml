@@ -22,6 +22,7 @@ repository               : "Huangwei-Chen/Huangwei-Chen.github.io"
 author:
   # Biographic information
   avatar           : "profile-defense-2023.jpeg"
+  avatar_preview   : "previews/profile-defense-2023.webp"
   name             : "Huangwei Chen (陈黄未)"
   pronouns         : # example: "she/her"  
   bio              : *description

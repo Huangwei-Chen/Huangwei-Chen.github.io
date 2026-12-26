@@ -9,8 +9,11 @@
   <div class="author__avatar">
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}">
-    {% elsif site.url contains "github.io" %}
-    	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+    {% elsif page.url == "/" and author.avatar_preview %}
+      <picture>
+        <source type="image/webp" srcset="{{ author.avatar_preview | prepend: '/images/' | relative_url }}">
+        <img src="{{ author.avatar | prepend: '/images/' | relative_url }}" class="author__avatar" alt="{{ author.name }}" fetchpriority="high">
+      </picture>
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
     {% endif %}

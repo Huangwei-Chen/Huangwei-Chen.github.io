@@ -707,6 +707,8 @@ a:focus-visible, button:focus-visible, [tabindex]:focus-visible {
 }
 .visitor-map img, .visitor-map iframe { max-width: 100%; }
 .jg-item, .jg-item img { border-radius: 6px; }
+.jg-item { display: block; min-width: 0; background: var(--home-tint); }
+.jg > .jg-item img { height: auto; }
 .back-to-top { width: 42px; height: 42px; color: var(--home-accent); }
 .page__footer {
   position: static;
